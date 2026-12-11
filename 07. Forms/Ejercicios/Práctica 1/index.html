@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 1</title>
+</head>
+<body>
+    <form id="formulario">
+        <label for="nombre">Nombre:
+            <input type="text" id="nombre" name="nombre">
+        </label>
+        <br><br>
+        <label for="correo">Correo:
+            <input type="email" id="correo" name="correo">
+        </label>
+        <br><br>
+        <label for="password">Contraseña:
+            <input type="password" id="password" name="password">
+        </label>
+        <br><br>
+        <label for="edad">Edad:
+            <input type="number" id="edad" name="edad">
+        </label>
+        <br><br>
+        <label for="fechaNac">Fecha Nacimiento:
+            <input type="date" id="fechaNac" name="fechaNac">
+        </label>
+        <br><br>
+        <label for="curso">Curso:
+            <select id="curso" name="curso">
+                <option value="DW">Desarrollo Web</option>
+                <option value="PJ">Programación Java</option>
+                <option value="BD">Base de Datos</option>
+            </select>
+        </label>
+        <br><br>
+        <label for="modalidad">Modalidad:
+            <input type="radio" id="presencial" name="modalidad" value="Presencial">Presencial
+            <input type="radio" id="online" name="modalidad" value="Online">Online
+        </label>
+        <br><br>
+        <label for="lenguajes">Lenguajes:
+            <input type="checkbox" id="js" name="lenguajes" value="JavaScript">JavaScript
+            <input type="checkbox" id="java" name="lenguajes" value="Java">Java
+            <input type="checkbox" id="python" name="lenguajes" value="Python">Python
+        </label>
+        <br><br>
+        <label for="condiciones">Aceptar condiciones
+            <input type="checkbox" name="condiciones" id="condiciones">
+        </label>
+        <br><br>
+        <button type="button" id="envio">Enviar</button>
+        <br><br>
+    </form>
+
+    <div id="caja">
+
+    </div>
+    <script src="codigo.js"></script>
+</body>
+</html>
