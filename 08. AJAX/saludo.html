@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Saludo AJAX</title>
+</head>
+<body>
+
+    <h2>Comprobación de acceso</h2>
+
+    <label>Introduce tu nombre:</label>
+    <input type="text" id="nombre">
+
+    <button onclick="mostrarSaludo()">
+        Enviar
+    </button>
+
+    <div id="resultado"></div>
+
+    <script>
+
+        function mostrarSaludo() {
+
+            // Recogemos el nombre introducido
+            var nombre = document.getElementById("nombre").value.trim();
+
+            // Mostramos el GIF de espera
+            document.getElementById("resultado").innerHTML =
+                '<img src="https://cdnjs.cloudflare.com/ajax/libs/galleriffic/2.0.1/css/loader.gif">';
+
+            // Creamos el objeto AJAX
+            var xhttp = new XMLHttpRequest();
+
+            // Esperamos los cambios de estado de la petición
+            xhttp.onreadystatechange = function() {
+
+                if (this.readyState == 4 && this.status == 200) {
+                    // Preparamos el mensaje
+                    var mensaje;
+
+                    mensaje = this.responseText;
+                    // Esperamos 3 segundos antes de mostrar el resultado
+                    setTimeout(function() {
+
+                        document.getElementById("resultado").innerHTML = mensaje;
+
+                    }, 3000);
+                }
+            };
+
+            // Abrimos la petición AJAX
+            xhttp.open("GET", "saluda.php?nombre=" + encodeURIComponent(nombre), true);
+
+            // Enviamos la petición
+            xhttp.send();
+        }
+
+    </script>
+
+</body>
+</html>
