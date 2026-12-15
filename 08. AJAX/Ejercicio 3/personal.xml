@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<personal>
+    <persona dni="20000000M">
+        <nombre>Juan</nombre>
+        <apellido1>López</apellido1>
+        <apellido2>Pérez</apellido2>
+    </persona>
+    <persona dni="20000001Y">
+        <nombre>Juan Carlos</nombre>
+        <apellido1>López</apellido1>
+        <apellido2>Pérez</apellido2>
+    </persona>
+    <persona dni="20000002F">
+        <nombre>María</nombre>
+        <apellido1>García</apellido1>
+        <apellido2>Ruiz</apellido2>
+    </persona>
+    <persona dni="20000003P">
+        <nombre>Antonio</nombre>
+        <apellido1>Martínez</apellido1>
+        <apellido2>López</apellido2>
+    </persona>
+    <persona dni="20000004D">
+        <nombre>Lucía</nombre>
+        <apellido1>Fernández</apellido1>
+        <apellido2>Gómez</apellido2>
+    </persona>
+    <persona dni="20000005X">
+        <nombre>Carmen</nombre>
+        <apellido1>Sánchez</apellido1>
+        <apellido2>Moreno</apellido2>
+    </persona>
+    <persona dni="20000006B">
+        <nombre>José Luis</nombre>
+        <apellido1>Romero</apellido1>
+        <apellido2>Navarro</apellido2>
+    </persona>
+    <persona dni="20000007N">
+        <nombre>Laura</nombre>
+        <apellido1>Torres</apellido1>
+        <apellido2>Jiménez</apellido2>
+    </persona>
+</personal>
